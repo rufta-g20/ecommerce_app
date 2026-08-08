@@ -1,0 +1,36 @@
+name: ecommerce_app
+description: "E-Commerce mobile application built with Flutter, Riverpod, and Dio."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+
+  # Networking (API Requests)
+  dio: ^5.4.3+1
+
+  # Local Persistence (Saving data on phone)
+  shared_preferences: ^2.2.3
+
+  # UI Helper Packages
+  cached_network_image: ^3.3.1
+  flutter_spinkit: ^5.2.1
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
