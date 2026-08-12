@@ -26,7 +26,7 @@ class CartScreen extends ConsumerWidget {
           ? const Center(
               child: Text(
                 'Your cart is empty',
-                style: TextStyle(fontSize: 16, color: Colors.grey),
+                style: TextStyle(fontSize: 16, color: Colors.white),
               ),
             )
           : Column(
